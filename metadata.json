@@ -1,0 +1,5 @@
+{
+  "name": "Gemma Chat PWA",
+  "description": "An offline-first Progressive Web App that runs Google's Gemma model locally on your device for a private chat experience, powered by Transformers.js and WebGPU.",
+  "requestFramePermissions": []
+}
